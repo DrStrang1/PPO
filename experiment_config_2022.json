@@ -1,0 +1,20 @@
+{
+  "dataset_period": {
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "train_period": {
+    "start": "2022-01-04",
+    "end": "2022-09-30"
+  },
+  "test_period": {
+    "start": "2022-10-03",
+    "end": "2022-12-30"
+  },
+  "core_experiments": [
+    "PPO",
+    "PPO+QP",
+    "LLM(SiliconFlow)+PPO+QP"
+  ],
+  "seeds": [42, 43]
+}

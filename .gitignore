@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 資料與產物（體積大或本機專用）
+processed_data/*.npz
+processed_data/raw_cache*/
+processed_data/*.html
+fnspid_raw/
+*.pth
+runs/
+runs_compact/
+
+# 論文 PDF（請勿上傳至公開倉庫除非已確認授權）
+*.pdf
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

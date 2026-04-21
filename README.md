@@ -226,3 +226,31 @@ Actor 將展平觀測還原為 `(batch, N, n_features)`；若與 `PortfolioEnv` 
 ---
 
 若本說明與程式不一致，以原始碼與 `arguments.py` 為準。
+
+---
+
+## 附錄：首次推送到 GitHub 倉庫 `PPO`
+
+本機已完成 **initial commit**。請在 GitHub 網頁建立**空倉庫**（名稱建議 `PPO`，不要勾選自動加入 README），然後在專案根目錄執行（將 `YOUR_USER` 換成你的 GitHub 使用者名）：
+
+```bash
+cd /path/to/thesis1   # 或本倉庫根目錄
+git branch -M main
+git remote add origin https://github.com/YOUR_USER/PPO.git
+git push -u origin main
+```
+
+若使用 SSH：
+
+```bash
+git remote add origin git@github.com:YOUR_USER/PPO.git
+git push -u origin main
+```
+
+若已安裝 [GitHub CLI](https://cli.github.com/) 且已 `gh auth login`，可一行建立並推送：
+
+```bash
+gh repo create PPO --public --source=. --remote=origin --push
+```
+
+推送前可視需要修改本倉庫的 `git config user.name` / `user.email`（目前僅為完成 commit 所設的本地占位）。
